@@ -1,0 +1,221 @@
+place_id,name,nation,region,population_estimate,is_official_city,size_tier,latitude,longitude,venue_target
+1,London,England,London,8800000,true,major,51.5074,-0.1278,10
+2,Luton,England,East of England,225000,false,major,51.8787,-0.4200,10
+3,Peterborough,England,East of England,215000,true,major,52.5695,-0.2405,10
+4,Southend-on-Sea,England,East of England,183000,true,mid,51.5459,0.7077,5
+5,Norwich,England,East of England,144000,true,mid,52.6309,1.2974,5
+6,Cambridge,England,East of England,145000,true,mid,52.2053,0.1218,5
+7,Ipswich,England,East of England,140000,false,mid,52.0567,1.1482,5
+8,Colchester,England,East of England,122000,true,mid,51.8860,0.8919,5
+9,Chelmsford,England,East of England,112000,true,mid,51.7356,0.4685,5
+10,Basildon,England,East of England,107000,false,mid,51.5761,0.4886,5
+11,Bedford,England,East of England,106000,false,mid,52.1350,-0.4700,5
+12,Watford,England,East of England,97000,false,mid,51.6565,-0.3973,5
+13,Hemel Hempstead,England,East of England,94000,false,mid,51.7526,-0.4692,5
+14,Stevenage,England,East of England,90000,false,mid,51.9022,-0.2015,5
+15,Harlow,England,East of England,86000,false,mid,51.7725,0.1028,5
+16,Grays,England,East of England,77000,false,mid,51.4750,0.3259,5
+17,Lowestoft,England,East of England,71000,false,mid,52.4766,1.7581,5
+18,Welwyn Garden City,England,East of England,51000,false,mid,51.8018,-0.2064,5
+19,Kings Lynn,England,East of England,42000,false,small,52.7515,0.3929,3
+20,Bury St Edmunds,England,East of England,41000,false,small,52.2476,0.7176,3
+21,Hatfield,England,East of England,39000,false,small,51.7633,-0.2264,3
+22,Great Yarmouth,England,East of England,38000,false,small,52.6076,1.7297,3
+23,Ely,England,East of England,20000,true,small,52.3981,0.2622,3
+24,Leicester,England,East Midlands,368000,true,major,52.6369,-1.1398,10
+25,Nottingham,England,East Midlands,330000,true,major,52.9548,-1.1581,10
+26,Derby,England,East Midlands,257000,true,major,52.9225,-1.4746,10
+27,Northampton,England,East Midlands,226000,false,major,52.2405,-0.9027,10
+28,Lincoln,England,East Midlands,103000,true,mid,53.2307,-0.5406,5
+29,Mansfield,England,East Midlands,77000,false,mid,53.1396,-1.1983,5
+30,Chesterfield,England,East Midlands,70000,false,mid,53.2350,-1.4210,5
+31,Loughborough,England,East Midlands,67000,false,mid,52.7721,-1.2064,5
+32,Kettering,England,East Midlands,56000,false,mid,52.3973,-0.7261,5
+33,Wellingborough,England,East Midlands,54000,false,mid,52.3026,-0.6946,5
+34,Corby,England,East Midlands,54000,false,mid,52.4883,-0.6899,5
+35,Newcastle upon Tyne,England,North East,300000,true,major,54.9783,-1.6178,10
+36,Sunderland,England,North East,274000,true,major,54.9061,-1.3813,10
+37,Middlesbrough,England,North East,140000,false,mid,54.5742,-1.2350,5
+38,Hartlepool,England,North East,93000,false,mid,54.6863,-1.2128,5
+39,Darlington,England,North East,92000,false,mid,54.5235,-1.5527,5
+40,Stockton-on-Tees,England,North East,83000,false,mid,54.5685,-1.3187,5
+41,Gateshead,England,North East,78000,false,mid,54.9527,-1.6035,5
+42,South Shields,England,North East,76000,false,mid,54.9986,-1.4321,5
+43,Washington,England,North East,53000,false,mid,54.9004,-1.5274,5
+44,Durham,England,North East,48000,true,small,54.7753,-1.5849,3
+45,Blyth,England,North East,37000,false,small,55.1267,-1.5085,3
+46,Redcar,England,North East,36000,false,small,54.6160,-1.0690,3
+47,Whitley Bay,England,North East,36000,false,small,55.0461,-1.4442,3
+48,Cramlington,England,North East,29000,false,small,55.0873,-1.5855,3
+49,Bishop Auckland,England,North East,25000,false,small,54.6615,-1.6780,3
+50,Manchester,England,North West,553000,true,major,53.4808,-2.2426,10
+51,Liverpool,England,North West,486000,true,major,53.4084,-2.9916,10
+52,Salford,England,North West,269000,true,major,53.4875,-2.2901,10
+53,Warrington,England,North West,211000,false,major,53.3900,-2.5970,10
+54,Preston,England,North West,141000,true,mid,53.7632,-2.7031,5
+55,Blackpool,England,North West,141000,false,mid,53.8142,-3.0503,5
+56,Chester,England,North West,133000,true,mid,53.1930,-2.8931,5
+57,Bolton,England,North West,128000,false,mid,53.5785,-2.4299,5
+58,Blackburn,England,North West,117000,false,mid,53.7488,-2.4818,5
+59,Wigan,England,North West,107000,false,mid,53.5450,-2.6325,5
+60,Stockport,England,North West,106000,false,mid,53.4106,-2.1575,5
+61,St Helens,England,North West,103000,false,mid,53.4540,-2.7375,5
+62,Rochdale,England,North West,97000,false,mid,53.6097,-2.1561,5
+63,Oldham,England,North West,96000,false,mid,53.5407,-2.1114,5
+64,Birkenhead,England,North West,89000,false,mid,53.3938,-3.0145,5
+65,Carlisle,England,North West,75000,true,mid,54.8951,-2.9382,5
+66,Crewe,England,North West,73000,false,mid,53.0989,-2.4413,5
+67,Burnley,England,North West,73000,false,mid,53.7893,-2.2484,5
+68,Runcorn,England,North West,62000,false,mid,53.3419,-2.7342,5
+69,Widnes,England,North West,61000,false,mid,53.3635,-2.7294,5
+70,Barrow-in-Furness,England,North West,56000,false,mid,54.1109,-3.2266,5
+71,Ellesmere Port,England,North West,56000,false,mid,53.2794,-2.9015,5
+72,Crosby,England,North West,52000,false,mid,53.4869,-3.0337,5
+73,Lancaster,England,North West,52000,true,mid,54.0466,-2.8007,5
+74,Macclesfield,England,North West,51000,false,mid,53.2587,-2.1257,5
+75,Chorley,England,North West,39000,false,small,53.6530,-2.6310,3
+76,Leyland,England,North West,38000,false,small,53.6920,-2.6880,3
+77,Accrington,England,North West,36000,false,small,53.7534,-2.3640,3
+78,Morecambe,England,North West,35000,false,small,54.0734,-2.8618,3
+79,Nelson,England,North West,30000,false,small,53.8354,-2.2177,3
+80,Workington,England,North West,25000,false,small,54.6426,-3.5459,3
+81,Brighton and Hove,England,South East,273000,true,major,50.8225,-0.1372,10
+82,Southampton,England,South East,253000,true,major,50.9097,-1.4044,10
+83,Milton Keynes,England,South East,248000,true,major,52.0406,-0.7594,10
+84,Reading,England,South East,219000,false,major,51.4543,-0.9781,10
+85,Portsmouth,England,South East,208000,true,major,50.8198,-1.0880,10
+86,Slough,England,South East,164000,false,mid,51.5105,-0.5950,5
+87,Oxford,England,South East,152000,true,mid,51.7520,-1.2577,5
+88,Crawley,England,South East,118000,false,mid,51.1092,-0.1872,5
+89,Basingstoke,England,South East,113000,false,mid,51.2667,-1.0876,5
+90,Worthing,England,South East,110000,false,mid,50.8148,-0.3722,5
+91,Maidstone,England,South East,107000,false,mid,51.2724,0.5293,5
+92,Eastbourne,England,South East,99000,false,mid,50.7684,0.2808,5
+93,Hastings,England,South East,92000,false,mid,50.8543,0.5736,5
+94,St Albans,England,South East,89000,true,mid,51.7554,-0.3360,5
+95,Bracknell,England,South East,84000,false,mid,51.4154,-0.7484,5
+96,Gosport,England,South East,84000,false,mid,50.7952,-1.1264,5
+97,Guildford,England,South East,77000,false,mid,51.2362,-0.5704,5
+98,High Wycombe,England,South East,77000,false,mid,51.6292,-0.7482,5
+99,Maidenhead,England,South East,75000,false,mid,51.5218,-0.7198,5
+100,Ashford,England,South East,74000,false,mid,51.1468,0.8714,5
+101,Chatham,England,South East,72000,false,mid,51.3700,0.5218,5
+102,Woking,England,South East,62000,false,mid,51.3162,-0.5600,5
+103,Aylesbury,England,South East,58000,false,mid,51.8168,-0.8084,5
+104,Farnborough,England,South East,57000,false,mid,51.2940,-0.7553,5
+105,Royal Tunbridge Wells,England,South East,57000,false,mid,51.1322,0.2631,5
+106,Canterbury,England,South East,55000,true,mid,51.2802,1.0789,5
+107,Reigate,England,South East,52000,false,mid,51.2373,-0.2050,5
+108,Folkestone,England,South East,47000,false,small,51.0814,1.1664,3
+109,Winchester,England,South East,45000,true,small,51.0632,-1.3080,3
+110,Fareham,England,South East,42000,false,small,50.8514,-1.1795,3
+111,Margate,England,South East,41000,false,small,51.3813,1.3862,3
+112,Aldershot,England,South East,36000,false,small,51.2480,-0.7590,3
+113,Chichester,England,South East,27000,true,small,50.8365,-0.7792,3
+114,Bristol,England,South West,472000,true,major,51.4545,-2.5879,10
+115,Plymouth,England,South West,264000,true,major,50.3755,-4.1427,10
+116,Swindon,England,South West,233000,false,major,51.5558,-1.7797,10
+117,Bournemouth,England,South West,197000,false,mid,50.7192,-1.8808,5
+118,Poole,England,South West,154000,false,mid,50.7150,-1.9870,5
+119,Gloucester,England,South West,134000,true,mid,51.8642,-2.2382,5
+120,Exeter,England,South West,131000,true,mid,50.7184,-3.5339,5
+121,Cheltenham,England,South West,119000,false,mid,51.8994,-2.0783,5
+122,Bath,England,South West,89000,true,mid,51.3811,-2.3590,5
+123,Weston-super-Mare,England,South West,76000,false,mid,51.3460,-2.9770,5
+124,Torquay,England,South West,65000,false,mid,50.4619,-3.5253,5
+125,Taunton,England,South West,60000,false,mid,51.0190,-3.1003,5
+126,Salisbury,England,South West,40000,true,small,51.0688,-1.7945,3
+127,Truro,England,South West,19000,true,small,50.2632,-5.0510,3
+128,Wells,England,South West,12000,true,small,51.2094,-2.6476,3
+129,Birmingham,England,West Midlands,1141000,true,major,52.4862,-1.8904,10
+130,Coventry,England,West Midlands,345000,true,major,52.4068,-1.5197,10
+131,Wolverhampton,England,West Midlands,254000,true,major,52.5870,-2.1270,10
+132,Stoke-on-Trent,England,West Midlands,252000,true,major,53.0027,-2.1794,10
+133,Telford,England,West Midlands,155000,false,mid,52.6766,-2.4469,5
+134,Worcester,England,West Midlands,101000,true,mid,52.1936,-2.2216,5
+135,Sutton Coldfield,England,West Midlands,95000,false,mid,52.5704,-1.8243,5
+136,Solihull,England,West Midlands,94000,false,mid,52.4130,-1.7780,5
+137,Nuneaton,England,West Midlands,86000,false,mid,52.5230,-1.4680,5
+138,Redditch,England,West Midlands,85000,false,mid,52.3065,-1.9456,5
+139,Dudley,England,West Midlands,80000,false,mid,52.5086,-2.0876,5
+140,Tamworth,England,West Midlands,77000,false,mid,52.6340,-1.6909,5
+141,West Bromwich,England,West Midlands,77000,false,mid,52.5191,-1.9946,5
+142,Newcastle-under-Lyme,England,West Midlands,74000,false,mid,53.0108,-2.2277,5
+143,Shrewsbury,England,West Midlands,72000,false,mid,52.7069,-2.7527,5
+144,Burton upon Trent,England,West Midlands,72000,false,mid,52.8020,-1.6425,5
+145,Rugby,England,West Midlands,70000,false,mid,52.3713,-1.2616,5
+146,Walsall,England,West Midlands,68000,false,mid,52.5860,-1.9826,5
+147,Stafford,England,West Midlands,68000,false,mid,52.8060,-2.1170,5
+148,Cannock,England,West Midlands,65000,false,mid,52.6900,-1.9670,5
+149,Hereford,England,West Midlands,61000,true,mid,52.0565,-2.7160,5
+150,Halesowen,England,West Midlands,58000,false,mid,52.4482,-2.0490,5
+151,Smethwick,England,West Midlands,56000,false,mid,52.4862,-1.9668,5
+152,Kidderminster,England,West Midlands,55000,false,mid,52.3887,-2.2490,5
+153,Royal Leamington Spa,England,West Midlands,55000,false,mid,52.2919,-1.5368,5
+154,Lichfield,England,West Midlands,34000,true,small,52.6836,-1.8271,3
+155,Leeds,England,Yorkshire and the Humber,812000,true,major,53.8008,-1.5491,10
+156,Sheffield,England,Yorkshire and the Humber,556000,true,major,53.3811,-1.4701,10
+157,Bradford,England,Yorkshire and the Humber,537000,true,major,53.7960,-1.7594,10
+158,Kingston upon Hull,England,Yorkshire and the Humber,267000,true,major,53.7676,-0.3274,10
+159,York,England,Yorkshire and the Humber,210000,true,major,53.9591,-1.0815,10
+160,Huddersfield,England,Yorkshire and the Humber,163000,false,mid,53.6458,-1.7850,5
+161,Doncaster,England,Yorkshire and the Humber,110000,true,mid,53.5228,-1.1285,5
+162,Rotherham,England,Yorkshire and the Humber,109000,false,mid,53.4326,-1.3635,5
+163,Wakefield,England,Yorkshire and the Humber,99000,true,mid,53.6830,-1.4977,5
+164,Barnsley,England,Yorkshire and the Humber,92000,false,mid,53.5527,-1.4791,5
+165,Halifax,England,Yorkshire and the Humber,88000,false,mid,53.7257,-1.8627,5
+166,Grimsby,England,Yorkshire and the Humber,86000,false,mid,53.5675,-0.0804,5
+167,Scunthorpe,England,Yorkshire and the Humber,79000,false,mid,53.5810,-0.6530,5
+168,Harrogate,England,Yorkshire and the Humber,77000,false,mid,53.9921,-1.5418,5
+169,Dewsbury,England,Yorkshire and the Humber,62000,false,mid,53.6913,-1.6330,5
+170,Scarborough,England,Yorkshire and the Humber,51000,false,mid,54.2828,-0.3974,5
+171,Keighley,England,Yorkshire and the Humber,51000,false,mid,53.8680,-1.9120,5
+172,Batley,England,Yorkshire and the Humber,49000,false,small,53.7160,-1.6340,3
+173,Castleford,England,Yorkshire and the Humber,39000,false,small,53.7260,-1.3560,3
+174,Bridlington,England,Yorkshire and the Humber,36000,false,small,54.0850,-0.1920,3
+175,Pontefract,England,Yorkshire and the Humber,30000,false,small,53.6920,-1.3130,3
+176,Ripon,England,Yorkshire and the Humber,17000,true,small,54.1381,-1.5244,3
+177,Belfast,Northern Ireland,Northern Ireland,345000,true,major,54.5973,-5.9301,10
+178,Londonderry,Northern Ireland,Northern Ireland,84000,true,mid,54.9966,-7.3086,5
+179,Newtownabbey,Northern Ireland,Northern Ireland,67000,false,mid,54.6591,-5.8598,5
+180,Craigavon,Northern Ireland,Northern Ireland,65000,false,mid,54.4456,-6.3876,5
+181,Bangor,Northern Ireland,Northern Ireland,61000,true,mid,54.6530,-5.6686,5
+182,Lisburn,Northern Ireland,Northern Ireland,45000,true,small,54.5162,-6.0580,3
+183,Ballymena,Northern Ireland,Northern Ireland,31000,false,small,54.8639,-6.2764,3
+184,Carrickfergus,Northern Ireland,Northern Ireland,28000,false,small,54.7154,-5.8084,3
+185,Newry,Northern Ireland,Northern Ireland,27000,true,small,54.1751,-6.3402,3
+186,Armagh,Northern Ireland,Northern Ireland,15000,true,small,54.3503,-6.6528,3
+187,Glasgow,Scotland,Scotland,633000,true,major,55.8642,-4.2518,10
+188,Edinburgh,Scotland,Scotland,524000,true,major,55.9533,-3.1883,10
+189,Aberdeen,Scotland,Scotland,199000,true,mid,57.1497,-2.0943,5
+190,Dundee,Scotland,Scotland,148000,true,mid,56.4620,-2.9707,5
+191,Paisley,Scotland,Scotland,77000,false,mid,55.8466,-4.4237,5
+192,East Kilbride,Scotland,Scotland,75000,false,mid,55.7643,-4.1769,5
+193,Inverness,Scotland,Scotland,63000,true,mid,57.4778,-4.2247,5
+194,Livingston,Scotland,Scotland,57000,false,mid,55.9024,-3.5159,5
+195,Dunfermline,Scotland,Scotland,55000,true,mid,56.0719,-3.4393,5
+196,Hamilton,Scotland,Scotland,54000,false,mid,55.7774,-4.0389,5
+197,Cumbernauld,Scotland,Scotland,51000,false,mid,55.9466,-3.9884,5
+198,Kirkcaldy,Scotland,Scotland,51000,false,mid,56.1132,-3.1671,5
+199,Perth,Scotland,Scotland,47000,true,small,56.3950,-3.4308,3
+200,Ayr,Scotland,Scotland,46000,false,small,55.4588,-4.6299,3
+201,Coatbridge,Scotland,Scotland,42000,false,small,55.8617,-4.0246,3
+202,Glenrothes,Scotland,Scotland,39000,false,small,56.1973,-3.1734,3
+203,Stirling,Scotland,Scotland,38000,true,small,56.1165,-3.9369,3
+204,Airdrie,Scotland,Scotland,37000,false,small,55.8619,-3.9813,3
+205,Falkirk,Scotland,Scotland,36000,false,small,56.0019,-3.7839,3
+206,Greenock,Scotland,Scotland,30000,false,small,55.9412,-4.7522,3
+207,Cardiff,Wales,Wales,362000,true,major,51.4816,-3.1791,10
+208,Swansea,Wales,Wales,246000,true,major,51.6214,-3.9436,10
+209,Newport,Wales,Wales,155000,true,mid,51.5842,-2.9977,5
+210,Wrexham,Wales,Wales,66000,true,mid,53.0463,-2.9927,5
+211,Bridgend,Wales,Wales,58000,false,mid,51.5050,-3.5766,5
+212,Barry,Wales,Wales,55000,false,mid,51.4000,-3.2700,5
+213,Llanelli,Wales,Wales,49000,false,small,51.6841,-4.1618,3
+214,Cwmbran,Wales,Wales,49000,false,small,51.6538,-3.0213,3
+215,Neath,Wales,Wales,47000,false,small,51.6630,-3.8030,3
+216,Pontypridd,Wales,Wales,33000,false,small,51.6020,-3.3427,3
+217,Colwyn Bay,Wales,Wales,30000,false,small,53.2935,-3.7264,3
+218,Bangor,Wales,Wales,19000,true,small,53.2274,-4.1293,3
+219,St Asaph,Wales,Wales,4000,true,small,53.2581,-3.4437,3
+220,St Davids,Wales,Wales,2000,true,small,51.8812,-5.2660,3

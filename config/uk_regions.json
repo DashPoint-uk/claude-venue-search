@@ -1,0 +1,119 @@
+{
+  "_description": "UK regions for batching venue generation. Each region is one Claude Agent invocation.",
+  "regions": [
+    {
+      "id": "london",
+      "name": "London",
+      "nation": "England",
+      "batch_number": 1,
+      "estimated_places": 1,
+      "venue_target_override": 20,
+      "notes": "Single place (London) but high venue density. Target 15-20 top venues across boroughs."
+    },
+    {
+      "id": "south_east",
+      "name": "South East",
+      "nation": "England",
+      "batch_number": 2,
+      "estimated_places": 28,
+      "notes": "Includes Brighton, Oxford, Reading, Southampton, Portsmouth, Canterbury, Guildford etc."
+    },
+    {
+      "id": "south_west",
+      "name": "South West",
+      "nation": "England",
+      "batch_number": 3,
+      "estimated_places": 18,
+      "notes": "Includes Bristol, Bath, Exeter, Plymouth, Bournemouth, Cheltenham, Gloucester etc."
+    },
+    {
+      "id": "east_of_england",
+      "name": "East of England",
+      "nation": "England",
+      "batch_number": 4,
+      "estimated_places": 18,
+      "notes": "Includes Cambridge, Norwich, Ipswich, Colchester, Southend, Luton, Peterborough etc."
+    },
+    {
+      "id": "east_midlands",
+      "name": "East Midlands",
+      "nation": "England",
+      "batch_number": 5,
+      "estimated_places": 12,
+      "notes": "Includes Nottingham, Leicester, Derby, Lincoln, Northampton, Chesterfield etc."
+    },
+    {
+      "id": "west_midlands",
+      "name": "West Midlands",
+      "nation": "England",
+      "batch_number": 6,
+      "estimated_places": 14,
+      "notes": "Includes Birmingham, Coventry, Wolverhampton, Worcester, Stoke-on-Trent, Hereford etc."
+    },
+    {
+      "id": "yorkshire_and_humber",
+      "name": "Yorkshire and the Humber",
+      "nation": "England",
+      "batch_number": 7,
+      "estimated_places": 14,
+      "notes": "Includes Leeds, Sheffield, York, Bradford, Hull, Harrogate, Wakefield etc."
+    },
+    {
+      "id": "north_west",
+      "name": "North West",
+      "nation": "England",
+      "batch_number": 8,
+      "estimated_places": 18,
+      "notes": "Includes Manchester, Liverpool, Chester, Lancaster, Preston, Blackpool, Warrington etc."
+    },
+    {
+      "id": "north_east",
+      "name": "North East",
+      "nation": "England",
+      "batch_number": 9,
+      "estimated_places": 8,
+      "notes": "Includes Newcastle, Sunderland, Durham, Middlesbrough, Darlington etc."
+    },
+    {
+      "id": "wales",
+      "name": "Wales",
+      "nation": "Wales",
+      "batch_number": 10,
+      "estimated_places": 12,
+      "notes": "Includes Cardiff, Swansea, Newport, Wrexham, Bangor, Aberystwyth, St Davids etc."
+    },
+    {
+      "id": "scotland",
+      "name": "Scotland",
+      "nation": "Scotland",
+      "batch_number": 11,
+      "estimated_places": 18,
+      "notes": "Includes Edinburgh, Glasgow, Aberdeen, Dundee, Inverness, Stirling, Perth, St Andrews etc."
+    },
+    {
+      "id": "northern_ireland",
+      "name": "Northern Ireland",
+      "nation": "Northern Ireland",
+      "batch_number": 12,
+      "estimated_places": 7,
+      "notes": "Includes Belfast, Derry/Londonderry, Lisburn, Newry, Armagh, Bangor NI etc."
+    }
+  ],
+
+  "batch_output_pattern": "output/batches/venues_{region_id}.csv",
+
+  "region_to_ons_mapping": {
+    "london": ["E12000007"],
+    "south_east": ["E12000008"],
+    "south_west": ["E12000009"],
+    "east_of_england": ["E12000006"],
+    "east_midlands": ["E12000004"],
+    "west_midlands": ["E12000005"],
+    "yorkshire_and_humber": ["E12000003"],
+    "north_west": ["E12000002"],
+    "north_east": ["E12000001"],
+    "wales": ["W99999999"],
+    "scotland": ["S99999999"],
+    "northern_ireland": ["N99999999"]
+  }
+}
